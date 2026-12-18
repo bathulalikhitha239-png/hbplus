@@ -3,6 +3,12 @@ React Native (Expo) app for Android, iOS and web. Google login is limited to `@h
 
 **Live demo:** https://kaleidoscopic-seahorse-8124c2.netlify.app
 
+## Screenshots
+![Login](screenshots/login.png)
+![Access restricted](screenshots/blocked.png)
+![User dashboard](screenshots/dashboard-user.png)
+![Admin dashboard](screenshots/dashboard-admin.png)
+
 ## Setup
 1. Create the app, then copy this folder's contents into it (overwrite when asked):
    ```bash
