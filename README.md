@@ -1,7 +1,7 @@
 # HB+ Portal
 React Native (Expo) app for Android, iOS and web. Google login is limited to `@hbplus.fit`.
 
-**Live demo:** add your Netlify URL here
+**Live demo:** https://kaleidoscopic-seahorse-8124c2.netlify.app
 
 ## Setup
 1. Create the app, then copy this folder's contents into it (overwrite when asked):
