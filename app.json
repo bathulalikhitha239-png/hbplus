@@ -8,11 +8,11 @@
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
-      "bundleIdentifier": "fit.hbplus.portal",
+      "bundleIdentifier": "fit.hbplus.portal.likhitha",
       "supportsTablet": true
     },
     "android": {
-      "package": "fit.hbplus.portal",
+      "package": "fit.hbplus.portal.likhitha",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",

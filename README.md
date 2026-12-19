@@ -8,6 +8,7 @@ React Native (Expo) app for Android, iOS and web. Google login is limited to `@h
 ![Access restricted](screenshots/blocked.png)
 ![User dashboard](screenshots/dashboard-user.png)
 ![Admin dashboard](screenshots/dashboard-admin.png)
+![Android](screenshots/android-blocked.png)
 
 ## Setup
 1. Create the app, then copy this folder's contents into it (overwrite when asked):

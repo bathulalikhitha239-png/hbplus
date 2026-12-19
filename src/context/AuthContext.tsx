@@ -47,7 +47,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     try {
       await signInWithGoogle();
     } catch (e: any) {
-      if (e?.code !== 'auth/popup-closed-by-user') setError('Sign-in failed. Please try again.');
+      if (e?.code !== 'auth/popup-closed-by-user') setError('Sign-in failed: ' + (e?.code ?? '') + ' ' + (e?.message ?? ''));
     } finally {
       // If Firebase has a user, the listener above ends the loading state.
       if (!auth.currentUser) setLoading(false);
